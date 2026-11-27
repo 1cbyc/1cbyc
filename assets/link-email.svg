@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="30" viewBox="0 0 80 30" fill="none">
+  <style>
+    .bg { fill: #f6f8fa; stroke: #d0d7de; }
+    .fg { fill: #1f2328; }
+    .ico { stroke: #1f2328; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #161b22; stroke: #30363d; }
+      .fg { fill: #e6edf3; }
+      .ico { stroke: #e6edf3; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="79" height="29" rx="14.5" class="bg"/>
+  <g transform="translate(12, 8.5)" class="ico" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <rect x="1" y="2" width="12" height="9" rx="1.5"/>
+    <path d="m1.5 2.5 5.5 4.25 5.5-4.25"/>
+  </g>
+  <text x="32" y="19" class="fg" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Email</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="52" height="30" viewBox="0 0 52 30" fill="none">
+  <style>
+    .bg { fill: #f6f8fa; stroke: #d0d7de; }
+    .fg { fill: #1f2328; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #161b22; stroke: #30363d; }
+      .fg { fill: #e6edf3; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="51" height="29" rx="14.5" class="bg"/>
+  <g transform="translate(13, 9) scale(0.5)" class="fg">
+    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+  </g>
+  <text x="30" y="19" class="fg" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">X</text>
+</svg>
