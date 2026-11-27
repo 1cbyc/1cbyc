@@ -12,7 +12,7 @@ I am a senior backend engineer with more than 14 years of experience building AP
 <p>
   <a href="https://nsisong.com"><img src="./assets/link-website.svg" alt="nsisong.com" height="30"></a>&nbsp;
   <a href="https://linkedin.com/in/isaacnsisong"><img src="./assets/link-linkedin.svg" alt="LinkedIn" height="30"></a>&nbsp;
-  <a href="https://x.com/1cbyc"><img src="./assets/link-x.svg" alt="X" height="30"></a>&nbsp;
+  <a href="https://x.com/1cbyc"><img src="./assets/link-x.svg" alt="Twitter" height="30"></a>&nbsp;
   <a href="mailto:ei@nsisong.com"><img src="./assets/link-email.svg" alt="Email" height="30"></a>
 </p>
 
