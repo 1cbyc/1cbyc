@@ -7,7 +7,7 @@
   </a>
 </p>
 
-I am a senior backend engineer with more than 14 years of experience building APIs, automation systems, internal tools, business platforms, and AI-enabled products across financial services, healthcare, enterprise workflows and cybersecurity. I work directly with founders, clients, and teams to turn messy business problems into shipped software.
+I am a senior backend engineer with more than 16 years of experience building APIs, automation systems, internal tools, business platforms, and AI-enabled products across financial services, healthcare, enterprise workflows and cybersecurity. I work directly with founders, clients, and teams to turn messy business problems into shipped software.
 
 <p>
   <a href="https://nsisong.com"><img src="./assets/link-website.svg" alt="nsisong.com" height="30"></a>&nbsp;
@@ -16,6 +16,7 @@ I am a senior backend engineer with more than 14 years of experience building AP
   <a href="mailto:ei@nsisong.com"><img src="./assets/link-email.svg" alt="Email" height="30"></a>
 </p>
 
+<!--
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
@@ -41,6 +42,7 @@ I am a senior backend engineer with more than 14 years of experience building AP
 </td>
 </tr>
 </table>
+-->
 
 #### Open source
 
